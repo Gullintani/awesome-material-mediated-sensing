@@ -1,66 +1,30 @@
 # Awesome Material-Mediated Sensing [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of **Human-Computer Interaction (HCI)** research on **material-mediated sensing**: interactive systems in which materials themselves (foams, textiles, silicone, paper, fluids, soil, living organisms, architected structures) act as the sensing medium through which bodily action and everyday context become legible to computation.
-
-> The organization of this repository follows our paper **[Ambient Material-Embodied Sensing: A Theoretical Framework for Interaction Design](https://doi.org/10.1145/3800645.3813002)** (DIS 2026, [PDF](https://welkin.dev/assets/pdf/DIS2026.pdf)). Papers are grouped by their primary **material transduction** family. If you find this repository useful, please [cite our paper](#citation). Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+> A curated list of **Human-Computer Interaction (HCI)** research on **material-mediated sensing**: interactive systems in which materials themselves (foams, textiles, silicone, paper, fluids, soil, living organisms, architected structures) act as the medium through which bodily action and everyday context become legible to computation.
 
 ## What Is Material-Mediated Sensing?
 
-**Material-mediated sensing is an HCI and interaction design concept, not a materials-science category.** It does not ask how to synthesize a better sensing material or how to improve a transducer's sensitivity. It asks how **material behavior takes part in interaction**: how the properties of a substrate shape what can be sensed, how people act with and through that substrate, and how systems interpret the resulting signals in everyday contexts.
+Material-mediated sensing is a concept from HCI and interaction design, not a materials-science category. In conventional interactive systems, a discrete sensor measures a person or the environment directly. In material-mediated sensing, interaction first changes a material: it deforms, scatters light, changes resistance or capacitance, resonates, or reacts chemically. A comparatively simple readout then captures that change, and the material's own properties (geometry, porosity, conductivity, elasticity) shape what can be sensed.
 
-| | Materials science / sensor engineering | Material-mediated sensing (HCI) |
-| --- | --- | --- |
-| **Unit of analysis** | A sensing material or device | An interactive arrangement of body, material, environment, and computation |
-| **Central question** | How sensitive, stable, and accurate is the transducer? | How does material behavior make interaction sensible, and how does it shape what people do? |
-| **Material variability** (drift, hysteresis, wear) | Noise to minimize | A design resource and a design challenge |
-| **Typical contribution** | New material, fabrication process, figures of merit | Interaction technique, interactive system, design framework, fabrication method for designers, user study |
-| **Typical venues** | *Nature Electronics*, *Advanced Materials*, *ACS Nano*, IEEE Sensors | CHI, UIST, TEI, DIS, IMWUT/UbiComp, CSCW, ISS |
+The focus of this list is therefore not on developing new sensing materials, but on how material behavior is designed, appropriated, and interpreted in interactive systems, and how it shapes the way people act.
 
-In **sensor-centric** systems, physical phenomena map directly onto a sensor's modality (a camera sees, an accelerometer feels motion). In **material-centric** systems, interaction and environmental change first produce *macroscopic changes in a material substrate* (it deforms, scatters light, charges, resonates, or changes chemically). A comparatively simple sensor then reads out the material's state. The material performs part of the sensing work and reshapes the *sensing field*.
+## Scope
 
-The **AMES** (Ambient Material-Embodied Sensing) framework describes this with three mechanisms:
+**Included:** HCI work (mainly CHI, UIST, TEI, DIS, IMWUT/UbiComp, CSCW, ISS, MobileHCI) in which sensing depends on the properties of a material substrate, and in which that material is part of an interaction technique, interactive artifact, fabrication method, or design study.
 
-```mermaid
-flowchart LR
-    B["Body and practice<br/>(press, stretch, blow, walk)"] -- Embodied Coupling --> M["Material substrate<br/>(deforms, scatters, charges)"]
-    E["Environment<br/>(light, humidity, airflow)"] -. context .-> M
-    M -- Material Transduction --> S["Signal readout<br/>(electrodes, photodiodes, mics)"]
-    S -- Ambient Inference --> I["Interpreted interaction<br/>(context-aware, adaptive)"]
-    M -- affordances and constraints guide action --> B
-```
+**Not included:**
+- materials-science or sensor-engineering papers that contribute a material or device without an interaction perspective;
+- materials used only as a cover or enclosure around a conventional sensor;
+- camera tracking of a surface that serves only as a visual target;
+- RF, mmWave, or Wi-Fi sensing that treats the body as a scatterer in an instrumented field.
 
-| Mechanism | Question it asks |
-| --- | --- |
-| **Material Transduction** | How does the substrate convert mechanical, optical, electrical, thermal, or chemical energy into a legible state change? |
-| **Embodied Coupling** | How do people's actions shape the material, and how do the material's affordances choreograph those actions? |
-| **Ambient Inference** | How does computation resolve noisy, drifting, context-dependent material signals into meaning? |
-
-## Scope and Boundaries
-
-**Core entries** are HCI works in which sensing is *intrinsic* to a material substrate and its continuous properties (conductivity, compliance, porosity, transmittance, resonance, electrochemistry), and in which that material is designed or appropriated as part of an interactive system.
-
-**Out of scope:**
-- materials-science papers whose contribution is a material or device without an interaction perspective;
-- materials used only as a cosmetic cover or ergonomic enclosure around a conventional, encapsulated sensor;
-- camera tracking of a deformable surface that serves only as a visual target;
-- RF, mmWave, or Wi-Fi sensing that treats the body and environment as scatterers in an instrumented field.
-
-**Boundary entries** are kept because they help draw the line. They are marked `boundary`, with a one-line note on what places them at the edge. The [AMES paper](https://doi.org/10.1145/3800645.3813002) (§6.4) gives four criteria for reasoning about these edges:
-
-1. **Temporal bandwidth:** does the material respond fast enough for interaction? Thermal and chemical processes are often slow and hysteretic.
-2. **Controllability:** can designers shape the material's response through morphology, constraints, or placement?
-3. **Separability from ambient confounds:** can the relevant signal be separated from uncontrolled environmental variation?
-4. **Legibility to users:** can people feel, see, or anticipate the material change that the system senses?
-
-A few foundational works from outside HCI venues (for example, *Nature* or CVPR) are included where HCI research builds directly on them. Their venue is marked `non-HCI venue`.
+Some entries sit at the edge of this scope and are kept for reference. They are marked `boundary`, with a one-line note on why. A few foundational works from outside HCI venues are marked `non-HCI venue`.
 
 ## Table of Contents
 
 - [What Is Material-Mediated Sensing?](#what-is-material-mediated-sensing)
-- [Scope and Boundaries](#scope-and-boundaries)
-- [AMES Exemplars at a Glance](#ames-exemplars-at-a-glance)
-- [Theory and Frameworks](#theory-and-frameworks)
-    - [Material-Mediated Sensing](#material-mediated-sensing)
+- [Scope](#scope)
+- [Related Theory and Frameworks](#related-theory-and-frameworks)
     - [Sensing in Interaction Design](#sensing-in-interaction-design)
     - [Materiality and Interactive Materials](#materiality-and-interactive-materials)
     - [Embodied and Tangible Interaction](#embodied-and-tangible-interaction)
@@ -84,37 +48,12 @@ A few foundational works from outside HCI venues (for example, *Nature* or CVPR)
     - [Textiles and Fibers](#textiles-and-fibers)
     - [Triboelectric, Piezoelectric, and Self-Powered Materials](#triboelectric-piezoelectric-and-self-powered-materials)
     - [Magnetic Materials](#magnetic-materials)
-    - [Room-Scale Surfaces](#room-scale-surfaces)
 - [Living, Ecological, and Edible Materials](#living-ecological-and-edible-materials)
 - [Fabrication and Prototyping](#fabrication-and-prototyping)
-- [Boundary Cases](#boundary-cases)
-- [Design Challenges: Context, Lifecycle, and Privacy](#design-challenges-context-lifecycle-and-privacy)
-- [Citation](#citation)
+- [Contributing](#contributing)
+- [Reference](#reference)
 
-## AMES Exemplars at a Glance
-
-The 12 analytical exemplars from the AMES paper (Table 1), organized by transduction family.
-
-| Family | System | Input → Sensing Modality | Material | Mechanism |
-| --- | --- | --- | --- | --- |
-| Mechanical | [Slyper et al.](https://dl.acm.org/doi/10.1145/1935701.1935744) | Bend → Contact | Silicone | **Structural occlusion:** V-grooves modulate circuit connectivity |
-| Mechanical | [Acoustruments](https://dl.acm.org/doi/10.1145/2702123.2702414) | Slide → Frequency | 3D-printed plastic | **Acoustic waveguide:** cavity geometry modulates resonant frequencies |
-| Mechanical | [SoundOff](https://dl.acm.org/doi/10.1145/3770666) | Movement → Resonance | Metal reeds | **Vibro-acoustic ID:** mechanical agitation triggers ultrasonic resonance |
-| Optical | [FuwaFuwa](https://dl.acm.org/doi/10.1145/2047196.2047263) | Squeeze → Reflectivity | Fiberfill (cotton) | **Internal scattering:** fiber density shift modulates the light path |
-| Optical | [Sugiura et al.](https://dl.acm.org/doi/10.1145/2380116.2380182) | Stretch → Transmittance | Elastic fabric | **Porosity shift:** fabric gaps modulate light transmission |
-| Optical | [Seeing the Wind](https://dl.acm.org/doi/10.1145/3626480) | Airflow → Transmittance | Aqueous mist | **Mie scattering:** fluid density changes modulate laser reflection |
-| Optical | [OptoSense](https://dl.acm.org/doi/10.1145/3411826) | Hover → Photovoltaic | OPV thin film | **Photoelectric effect:** ambient light harvesting as the signal source |
-| Electrical | [iSkin](https://dl.acm.org/doi/10.1145/2702123.2702391) | Touch → Capacitance | Carbon-PDMS | **Layered capacitance:** distance and area shift in multilayer electrodes |
-| Electrical | [foamin](https://dl.acm.org/doi/10.1145/3411763.3451547) | Press → Resistance | Conductive foam | **Piezoresistivity:** porous structure modulates conductive paths |
-| Electrical | [MetaSense](https://dl.acm.org/doi/10.1145/3472749.3474806) | Shear → Capacitance | Conductive TPU | **Geometric capacitance:** grid deformation modulates capacitance |
-| Electrical | [Liu et al.](https://dl.acm.org/doi/10.1145/3706598.3714194) | Various → Pulse | PTFE / Cu foil | **Triboelectrification:** contact-separation generates transient pulses |
-| Electrical | [SoilSense](https://dl.acm.org/doi/10.1145/3746059.3747675) | Press → Voltage | Soil | **Bioelectrochemical modulation:** pressure shifts ion transport in soil microbial fuel cells |
-
-## Theory and Frameworks
-
-### Material-Mediated Sensing
-
-1. **"Ambient Material-Embodied Sensing: A Theoretical Framework for Interaction Design"**. *Min et al.* DIS 2026. [[Paper](https://dl.acm.org/doi/10.1145/3800645.3813002)] [[PDF](https://welkin.dev/assets/pdf/DIS2026.pdf)]
+## Related Theory and Frameworks
 
 ### Sensing in Interaction Design
 
@@ -252,7 +191,9 @@ Material composition, geometry, and electrode layout turn touch, deformation, pr
 9. **"Multi-Touch Skin: A Thin and Flexible Multi-Touch Sensor for On-Skin Input"**. *Nittala et al.* CHI 2018. [[Paper](https://dl.acm.org/doi/10.1145/3173574.3173607)]
 10. **"Pulp Nonfiction: Low-Cost Touch Tracking for Paper"**. *Zhang et al.* CHI 2018. [[Paper](https://dl.acm.org/doi/10.1145/3173574.3173691)]
 11. **"Indutivo: Contact-Based, Object-Driven Interactions with Inductive Sensing"**. *Gong et al.* UIST 2018. [[Paper](https://dl.acm.org/doi/10.1145/3242587.3242662)]
-12. **"FlexTouch: Enabling Large-Scale Interaction Sensing Beyond Touchscreens Using Flexible and Conductive Materials"**. *Wang et al.* IMWUT 2019. [[Paper](https://dl.acm.org/doi/10.1145/3351267)]
+12. **"Wall++: Room-Scale Interactive and Context-Aware Sensing"**. *Zhang et al.* CHI 2018. [[Paper](https://dl.acm.org/doi/10.1145/3173574.3173847)]
+13. **"FlexTouch: Enabling Large-Scale Interaction Sensing Beyond Touchscreens Using Flexible and Conductive Materials"**. *Wang et al.* IMWUT 2019. [[Paper](https://dl.acm.org/doi/10.1145/3351267)]
+14. **"Flexel: A Modular Floor Interface for Room-Scale Tactile Sensing"**. *Yoshida et al.* UIST 2022. [[Paper](https://dl.acm.org/doi/10.1145/3526113.3545699)]
 
 ### Architected and Metamaterial Structures
 
@@ -292,12 +233,6 @@ Here, interaction supplies the energy: the same physical exchange that generates
     - *Boundary:* the embedded magnet works mainly as a marker for an external Hall-sensor array; the material does little transduction of its own.
 2. **"Mechamagnets: Designing and Fabricating Haptic and Functional Physical Inputs with Embedded Magnets"**. *Zheng et al.* TEI 2019. [[Paper](https://dl.acm.org/doi/10.1145/3294109.3295622)]
 
-### Room-Scale Surfaces
-
-1. **"Wall++: Room-Scale Interactive and Context-Aware Sensing"**. *Zhang et al.* CHI 2018. [[Paper](https://dl.acm.org/doi/10.1145/3173574.3173847)]
-2. **"Sprayable User Interfaces: Prototyping Large-Scale Interactive Surfaces with Sensors and Displays"**. *Wessely et al.* CHI 2020. [[Paper](https://dl.acm.org/doi/10.1145/3313831.3376249)]
-3. **"Flexel: A Modular Floor Interface for Room-Scale Tactile Sensing"**. *Yoshida et al.* UIST 2022. [[Paper](https://dl.acm.org/doi/10.1145/3526113.3545699)]
-
 ## Living, Ecological, and Edible Materials
 
 Sensing media that are alive, ecological, or consumable. Signals evolve slowly, depend on the environment, and need ongoing care.
@@ -324,34 +259,13 @@ Methods and toolkits that let designers make sensing materials.
 7. **"Stretchis: Fabricating Highly Stretchable User Interfaces"**. *Wessely et al.* UIST 2016. [[Paper](https://dl.acm.org/doi/10.1145/2984511.2984521)]
 8. **"Shape-Aware Material: Interactive Fabrication with ShapeMe"**. *Wessely et al.* UIST 2018. [[Paper](https://dl.acm.org/doi/10.1145/3242587.3242619)]
 9. **"./trilaterate: A Fabrication Pipeline to Design and 3D Print Hover-, Touch-, and Force-Sensitive Objects"**. *Schmitz et al.* CHI 2019. [[Paper](https://dl.acm.org/doi/10.1145/3290605.3300684)]
+10. **"Sprayable User Interfaces: Prototyping Large-Scale Interactive Surfaces with Sensors and Displays"**. *Wessely et al.* CHI 2020. [[Paper](https://dl.acm.org/doi/10.1145/3313831.3376249)]
 
-## Boundary Cases
+## Contributing
 
-Works whose primary transduction family is unclear, or which sit just outside AMES. In most of them the sensing apparatus is still instrumented and the locus of transduction remains in the device. They become relevant when structures or media are designed to *shape* wave interactions (resonance, attenuation, scattering), so that part of the sensing function moves into the physical configuration.
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for what fits the list and how to format entries.
 
-1. **"IDSense: A Human Object Interaction Detection System Based on Passive UHF RFID"**. *Li et al.* CHI 2015. [[Paper](https://dl.acm.org/doi/10.1145/2702123.2702178)] `boundary`
-    - *Boundary:* off-the-shelf tags; the interaction is inferred from how bodies and objects disturb the RF channel rather than from a designed material.
-2. **"PaperID: A Technique for Drawing Functional Battery-Free Wireless Interfaces on Paper"**. *Li et al.* CHI 2016. [[Paper](https://dl.acm.org/doi/10.1145/2858036.2858249)] `boundary`
-    - *Boundary:* closer to AMES: the drawn antenna geometry and paper substrate shape how touch and motion modulate the RF response.
-3. **"ThermalSense: Determining Dynamic Thermal Comfort Preferences using Thermographic Imaging"**. *Ranjan et al.* UbiComp 2016. [[Paper](https://dl.acm.org/doi/10.1145/2971648.2971659)] `boundary`
-    - *Boundary:* a thermal camera reads the body directly (sensor-centric), and thermal phenomena have low temporal bandwidth.
-4. **"Vibrosight: Long-Range Vibrometry for Smart Environment Sensing"**. *Zhang et al.* UIST 2018. [[Paper](https://dl.acm.org/doi/10.1145/3242587.3242608)] `boundary`
-    - *Boundary:* objects' own vibrations carry the signal, but a remote laser instrument does the sensing; the retroreflective tags are markers, not transducers.
-5. **"Wi-Fi Sensing Techniques for Human Activity Recognition: Brief Survey, Potential Challenges, and Research Directions"**. *Miao et al.* ACM Computing Surveys 2025. [[Paper](https://dl.acm.org/doi/10.1145/3705893)] `boundary`
-    - *Boundary:* a reference point for what AMES excludes: the body is a scatterer in an instrumented RF field, with no designed material substrate.
-6. **"Demonstration of Meta-antenna: Mechanically Frequency Reconfigurable Metamaterial Antennas"**. *AlAlawi et al.* UIST Adjunct 2025. [[Paper](https://dl.acm.org/doi/10.1145/3746058.3758991)] `boundary`
-    - *Boundary:* closer to AMES: mechanical deformation of a metamaterial structure materializes the RF response, delegating part of sensing to the physical configuration.
-
-## Design Challenges: Context, Lifecycle, and Privacy
-
-Material-mediated sensing moves uncertainty into the material: drift, wear, fabrication variance, and environmental dependence become part of how sensing works. It also changes how people notice and negotiate being sensed. The works below do not sense through materials themselves, but they inform how material sensing is made legible and negotiable.
-
-1. **"Tangible Privacy: Towards User-Centric Sensor Designs for Bystander Privacy"**. *Ahmad et al.* CSCW 2020. [[Paper](https://dl.acm.org/doi/10.1145/3415187)]
-2. **"Privacy Care: A Tangible Interaction Framework for Privacy Management"**. *Mehta et al.* TOIT 2021. [[Paper](https://dl.acm.org/doi/10.1145/3430506)]
-
-## Citation
-
-If you find this repository useful, please cite:
+## Reference
 
 ```bibtex
 @inproceedings{min2026ames,

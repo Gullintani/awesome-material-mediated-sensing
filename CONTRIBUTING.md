@@ -11,17 +11,17 @@ Prefer papers from HCI venues (CHI, UIST, TEI, DIS, IMWUT/UbiComp, CSCW, ISS, Mo
 - it is a materials-science or sensor-engineering contribution without an interaction perspective;
 - the material is only an enclosure around a conventional sensor.
 
-Before adding a paper, ask the three AMES questions:
+Before adding a paper, it helps to check:
 
-1. **Material Transduction:** which material property converts the phenomenon into a signal?
-2. **Embodied Coupling:** how do people's actions shape the material, and how does it guide them?
-3. **Ambient Inference:** how is the material signal interpreted in context?
+1. Which material property converts the phenomenon into a signal?
+2. How do people's actions change the material, and how does the material shape those actions?
+3. How is the material signal interpreted by the system?
 
 If you are unsure, open an issue and we can discuss it.
 
 ## Boundary entries
 
-Work at the edge of the scope can still be added, but it must say why it is at the edge. Use the four criteria in [Scope and Boundaries](README.md#scope-and-boundaries) (temporal bandwidth, controllability, separability from ambient confounds, legibility to users). Add a `boundary` tag and a one-line note:
+Work at the edge of the scope can still be added, but it must say why it is at the edge. See [Scope](README.md#scope). Add a `boundary` tag and a one-line note:
 
 ```markdown
 1. **"Title"**. *Surname et al.* VENUE YEAR. [[Paper](https://doi.org/...)] `boundary`
